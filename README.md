@@ -6,9 +6,8 @@ Catatan belajar keamanan siber saya. Isinya singkat, bertahap, dan cuma yang sud
 
 - `linux/` — dasar Linux (command, permission, proses)
 - `networking/` — dasar jaringan (IP, DNS, HTTP, port)
-- `web-security/` — konsep dasar keamanan web
+- `web-security/` — konsep dasar keamanan web + kosakata
 - `tools/` — catatan tool yang pernah dicoba
-- `ctf/` — catatan/writeup singkat
 
 ## Format catatan
 
